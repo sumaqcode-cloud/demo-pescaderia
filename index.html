@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_PE">
+    <meta property="og:url" content="https://demo-pescaderia.sumaqcode-8e8.workers.dev/">
+    <meta property="og:title" content="Pescadería El Marino | Arequipa">
+    <meta property="og:description" content="Del muelle directo a tu mesa. Pide por WhatsApp.">
+    <meta property="og:image" content="https://demo-pescaderia.sumaqcode-8e8.workers.dev/assets/og-share.jpg">
+    <meta property="og:image:width" content="640">
+    <meta property="og:image:height" content="400">
+    <meta name="twitter:card" content="summary_large_image">
+    <title>Pescadería El Marino | Pescado fresco del día en Arequipa</title>
+    <meta name="description" content="Pescado y mariscos frescos que llegan cada madrugada. Mira la pizarra del día, arma tu pedido por kilo y recíbelo en casa en Arequipa.">
+    <meta name="theme-color" content="#0c2a43">
+    <link rel="icon" type="image/svg+xml" href="assets/logo/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,600&family=DM+Sans:wght@400;500;700&family=Kalam:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <script src="config/site-config.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/catalog.js" defer></script>
+    <script src="js/contact.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <div class="tidebar">
+        <div class="container tidebar-inner">
+            <span>⚓ Hoy la pesca llegó a las <strong data-config="arrivalTime">5:30 a.m.</strong></span>
+            <span class="status" data-open-status></span>
+        </div>
+    </div>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="#inicio" class="brand" aria-label="Pescadería El Marino, ir al inicio">
+                <svg class="brand-logo" viewBox="0 0 48 48" aria-hidden="true">
+                    <circle cx="24" cy="24" r="23" fill="#0c2a43"/>
+                    <path d="M10 25c6-8 16-10 24-4l6-5v16l-6-5c-8 6-18 4-24-2z" fill="#e9f4f6"/>
+                    <circle cx="16" cy="23" r="1.8" fill="#0c2a43"/>
+                    <path d="M8 36c4 2 8 2 12 0s8-2 12 0 8 2 8 0" stroke="#ff6b4a" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+                </svg>
+                <span class="brand-text">El Marino<small>pescadería · desde 1998</small></span>
+            </a>
+
+            <nav id="site-nav" class="site-nav" aria-label="Principal">
+                <a href="#pizarra">Pizarra del día</a>
+                <a href="#pedido">Arma tu pedido</a>
+                <a href="#guia">¿Qué pescado uso?</a>
+                <a href="#puesto">El puesto</a>
+                <a href="#" data-wa="general" class="btn btn-coral nav-cta">Escríbenos</a>
+            </nav>
+
+            <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="site-nav">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+    <div class="nav-overlay" aria-hidden="true"></div>
+
+    <main id="contenido">
+
+        <!-- HERO -->
+        <section class="hero" id="inicio">
+            <div class="container hero-inner">
+                <div class="hero-copy">
+                    <p class="eyebrow">Pesca del día · Arequipa</p>
+                    <h1>Del muelle a tu mesa, <em>antes del almuerzo.</em></h1>
+                    <p class="hero-lead">Cada madrugada elegimos el pescado y los mariscos uno por uno. Te lo limpiamos y cortamos como lo vas a cocinar.</p>
+                    <div class="hero-actions">
+                        <a href="#pizarra" class="btn btn-coral">¿Qué llegó hoy?</a>
+                        <a href="#pedido" class="btn btn-light">Hacer mi pedido</a>
+                    </div>
+                </div>
+                <div class="hero-art" aria-hidden="true">
+                    <div class="porthole">
+                        <div class="bubbles"><i></i><i></i><i></i><i></i><i></i></div>
+                        <div class="hero-fish" data-art="fish" data-color="#c5d3db"></div>
+                        <div class="hero-fish hero-fish-2" data-art="fish" data-color="#ff8a65"></div>
+                    </div>
+                    <div class="stamp"><span>100%</span>fresco<br>del día</div>
+                </div>
+            </div>
+            <svg class="waves" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M0 60c120 30 240 30 360 0s240-30 360 0 240 30 360 0 240-30 360 0v60H0z" fill="#f6f1e8"/>
+                <path d="M0 80c120 24 240 24 360 0s240-24 360 0 240 24 360 0 240-24 360 0v40H0z" fill="#f6f1e8" opacity=".6" transform="translate(0 -14)"/>
+            </svg>
+        </section>
+
+        <!-- PIZARRA -->
+        <section class="section pizarra-sec" id="pizarra">
+            <div class="container pizarra-wrap">
+                <div class="pizarra-intro reveal">
+                    <p class="eyebrow eyebrow-dark">Actualizada cada mañana</p>
+                    <h2>La pizarra del día</h2>
+                    <p class="section-sub">Lo que hay hoy en el puesto, con su precio. Cuando algo se acaba, lo marcamos aquí.</p>
+                    <ul class="legend">
+                        <li><span class="pill ok">Hay</span> disponible</li>
+                        <li><span class="pill low">Pocos</span> quedan pocos</li>
+                        <li><span class="pill out">Agotado</span> vuelve mañana</li>
+                    </ul>
+                </div>
+                <div class="pizarra reveal">
+                    <div class="pizarra-head">
+                        <span class="chalk-title">Pesca de hoy</span>
+                        <span class="chalk-date" data-today></span>
+                    </div>
+                    <ul class="chalk-list" data-pizarra></ul>
+                    <p class="chalk-foot">Precios por kilo, salvo choros (por docena).</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- PEDIDO -->
+        <section class="section pedido" id="pedido">
+            <div class="container">
+                <div class="section-head reveal">
+                    <p class="eyebrow eyebrow-dark">Pide por WhatsApp</p>
+                    <h2>Arma tu pedido</h2>
+                    <p class="section-sub">Elige el producto, la cantidad y cómo lo quieres. Nosotros lo dejamos listo para la olla.</p>
+                </div>
+
+                <div class="pedido-grid">
+                    <div class="pick" data-pick></div>
+
+                    <aside class="cart reveal" aria-labelledby="cart-title">
+                        <h3 id="cart-title">Tu pedido</h3>
+                        <ul class="cart-list" data-cart></ul>
+                        <p class="cart-empty" data-cart-empty>Todavía no agregas nada. Elige algo de la izquierda 🐟</p>
+                        <div class="cart-total"><span>Total aprox.</span><strong data-cart-total>S/ 0.00</strong></div>
+                        <div class="cart-opts">
+                            <label class="opt"><input type="radio" name="entrega" value="Delivery" checked> Delivery</label>
+                            <label class="opt"><input type="radio" name="entrega" value="Recojo en el puesto"> Recojo en el puesto</label>
+                        </div>
+                        <label class="sr-only" for="cart-ref">Dirección o referencia</label>
+                        <input id="cart-ref" class="cart-ref" type="text" placeholder="Dirección o referencia (opcional)" data-cart-ref>
+                        <button type="button" class="btn btn-coral btn-block" data-cart-send disabled>Enviar pedido por WhatsApp</button>
+                        <p class="cart-note" data-config="deliveryNote">Delivery en Arequipa de 9 a.m. a 2 p.m.</p>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- GUÍA -->
+        <section class="section guia" id="guia">
+            <div class="container">
+                <div class="section-head reveal">
+                    <p class="eyebrow">Consejo de casera</p>
+                    <h2>¿Qué pescado uso para…?</h2>
+                </div>
+                <div class="guide" data-guide></div>
+            </div>
+        </section>
+
+        <!-- FRESCURA -->
+        <section class="section frescura" aria-label="Nuestra garantía">
+            <div class="container frescura-grid">
+                <div class="fresh reveal">
+                    <span class="fresh-ico">🌊</span>
+                    <h3>Llega de madrugada</h3>
+                    <p>Recibimos la pesca de la costa cada día. Nada de congelado, salvo el salmón importado.</p>
+                </div>
+                <div class="fresh reveal">
+                    <span class="fresh-ico">🧊</span>
+                    <h3>Cadena de frío</h3>
+                    <p>Hielo en escamas desde que llega hasta tu puerta, en cajas térmicas.</p>
+                </div>
+                <div class="fresh reveal">
+                    <span class="fresh-ico">🔪</span>
+                    <h3>Limpio y cortado</h3>
+                    <p>Descamado, eviscerado y cortado sin costo extra. Tú solo cocinas.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- PUESTO -->
+        <section class="section puesto" id="puesto">
+            <div class="container puesto-inner">
+                <div class="puesto-info reveal">
+                    <p class="eyebrow eyebrow-dark">Visítanos</p>
+                    <h2>El puesto</h2>
+                    <p class="puesto-addr"><span data-config="address">Mercado San Camilo, puesto 38</span><br><span data-config="city">Arequipa</span></p>
+                    <ul class="schedule" data-schedule></ul>
+                    <div class="puesto-actions">
+                        <a href="#" data-map-link class="btn btn-navy">Cómo llegar</a>
+                        <a data-tel href="#" class="btn btn-outline"><span data-config="phoneDisplay">+51 945 625 991</span></a>
+                    </div>
+                    <p class="tip">💡 Llega temprano: lo mejor se va antes de las 10 a.m.</p>
+                </div>
+                <div class="map-frame reveal">
+                    <iframe data-map-embed title="Mapa de Pescadería El Marino" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <svg class="waves waves-top" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30c120 20 240 20 360 0s240-20 360 0 240 20 360 0 240-20 360 0V0H0z" fill="#ffffff"/></svg>
+        <div class="container footer-inner">
+            <div>
+                <span class="brand-text brand-text-light">El Marino<small>pescadería · desde 1998</small></span>
+                <p class="footer-tag" data-config="tagline">Del muelle directo a tu mesa.</p>
+            </div>
+            <div class="footer-links">
+                <a data-tel href="#"><span data-config="phoneDisplay">+51 945 625 991</span></a>
+                <a data-mail href="#"><span data-config="email">pedidos@elmarino.pe</span></a>
+                <div class="social" data-social></div>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>© <span data-year>2026</span> Pescadería El Marino. Negocio ficticio de demostración.</p>
+            <p>Demo creada por <a href="https://sumaqcodestudio.com/" target="_blank" rel="noopener">SumaqCodeStudio</a> · ¿Quieres una así? <a href="https://wa.me/51945625991?text=Hola%2C%20vi%20la%20demo%20de%20pescader%C3%ADa%20y%20quiero%20una%20web%20as%C3%AD" target="_blank" rel="noopener">Escríbenos</a></p>
+        </div>
+    </footer>
+
+    <a class="wa-float" data-wa="general" href="#" aria-label="Escribir por WhatsApp">
+        <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.7-.3-1.4-.7-2-1.2-.5-.5-1-1.1-1.3-1.7-.1-.2 0-.4.1-.5l.4-.4.2-.4v-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.6.6-.9 1.4-.9 2.2 0 .9.4 1.8.9 2.5 1.1 1.6 2.5 2.9 4.2 3.7.5.2.9.4 1.4.5.5.2 1 .1 1.4.1.5-.1 1.4-.6 1.6-1.1.2-.5.2-1 .1-1.1l-.5-.3z"/></svg>
+    </a>
+</body>
+</html>
