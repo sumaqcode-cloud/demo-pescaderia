@@ -1,6 +1,6 @@
 /* =========================================================
    catalog.js — Pizarra del día, armador de pedidos y guía
-   Ilustraciones marinas en SVG (no requieren fotos).
+   Fotos reales por producto (config `photo`) con ilustraciones SVG de respaldo.
    ========================================================= */
 (function () {
     'use strict';
@@ -103,7 +103,7 @@
         pick.innerHTML = items.map(function (it, i) {
             var out = it.status === 'out';
             return '<article class="pick-card reveal' + (out ? ' is-out' : '') + '" data-i="' + i + '">' +
-                '<div class="pick-media">' + art(it.icon, it.color) + (out ? '<span class="pick-out">Agotado hoy</span>' : '') + '</div>' +
+                '<div class="pick-media' + (it.photo ? ' has-photo' : '') + '">' + (it.photo ? '<img class="pick-photo" src="' + esc(it.photo) + '" alt="' + esc(it.name) + '" loading="lazy" width="800" height="500">' : art(it.icon, it.color)) + (out ? '<span class="pick-out">Agotado hoy</span>' : '') + '</div>' +
                 '<div class="pick-body">' +
                     '<div class="pick-top"><h3>' + esc(it.name) + '</h3><strong>' + SC.money(it.price) + '<small>/' + esc(it.unit) + '</small></strong></div>' +
                     '<div class="preps" role="group" aria-label="Cómo lo quieres">' + (it.preps || []).map(function (p, j) {
@@ -197,8 +197,8 @@
     if (guide) {
         var dishIcons = ['🍋', '🍲', '🍳', '🔥'];
         guide.innerHTML = (cfg.guide || []).map(function (g, i) {
-            return '<article class="guide-card reveal">' +
-                '<span class="guide-ico" aria-hidden="true">' + (dishIcons[i] || '🐟') + '</span>' +
+            return '<article class="guide-card reveal' + (g.photo ? ' has-photo' : '') + '">' +
+                (g.photo ? '<div class="guide-photo"><img src="' + esc(g.photo) + '" alt="' + esc(g.dish) + '" loading="lazy" width="640" height="420"><span class="guide-ico" aria-hidden="true">' + (dishIcons[i] || '🐟') + '</span></div>' : '<span class="guide-ico" aria-hidden="true">' + (dishIcons[i] || '🐟') + '</span>') +
                 '<h3>' + esc(g.dish) + '</h3>' +
                 '<p>' + esc(g.tip) + '</p>' +
                 '<p class="guide-fish"><span>Usa:</span> ' + esc(g.fish) + '</p>' +

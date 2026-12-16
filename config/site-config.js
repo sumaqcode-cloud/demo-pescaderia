@@ -39,25 +39,26 @@ window.siteConfig = {
     /* ---------- Pizarra del día ----------
        status: 'ok' (disponible) | 'low' (quedan pocos) | 'out' (agotado)
        icon: fish | flat | filet | shrimp | mussel | squid | mix
+       photo: foto del producto en assets/img/productos/ (opcional; si falta se usa el icono SVG)
        preps: cómo se puede preparar el pedido */
     catch: [
-        { name: 'Corvina', unit: 'kg', price: 32, status: 'ok', icon: 'fish', color: '#b8c6cf', preps: ['Entero', 'Fileteado', 'Para cebiche', 'Para sudado'] },
-        { name: 'Bonito', unit: 'kg', price: 14, status: 'ok', icon: 'fish', color: '#5c7f9c', preps: ['Entero', 'Fileteado', 'Para cebiche', 'Para sudado'] },
-        { name: 'Lenguado', unit: 'kg', price: 48, status: 'low', icon: 'flat', color: '#c9b393', preps: ['Entero', 'Fileteado', 'Para cebiche'] },
-        { name: 'Jurel', unit: 'kg', price: 10, status: 'low', icon: 'fish', color: '#7d97a8', preps: ['Entero', 'Para frito', 'Para sudado'] },
-        { name: 'Filete de salmón', unit: 'kg', price: 65, status: 'ok', icon: 'filet', color: '#ff9b7a', preps: ['En lomo', 'En cubos'] },
-        { name: 'Langostinos grandes', unit: 'kg', price: 45, status: 'ok', icon: 'shrimp', color: '#ff8a65', preps: ['Con cáscara', 'Pelados'] },
-        { name: 'Choros', unit: 'docena', price: 12, status: 'ok', icon: 'mussel', color: '#2f3b52', preps: ['Enteros', 'Limpios'] },
-        { name: 'Pota limpia', unit: 'kg', price: 18, status: 'out', icon: 'squid', color: '#e8c7b5', preps: ['En anillos', 'En tiras'] },
-        { name: 'Mix para cebiche', unit: 'kg', price: 28, status: 'ok', icon: 'mix', color: '#ffb199', preps: ['Listo para preparar'] }
+        { name: 'Corvina', unit: 'kg', price: 32, status: 'ok', icon: 'fish', color: '#b8c6cf', photo: 'assets/img/productos/corvina.jpg', preps: ['Entero', 'Fileteado', 'Para cebiche', 'Para sudado'] },
+        { name: 'Bonito', unit: 'kg', price: 14, status: 'ok', icon: 'fish', color: '#5c7f9c', photo: 'assets/img/productos/bonito.jpg', preps: ['Entero', 'Fileteado', 'Para cebiche', 'Para sudado'] },
+        { name: 'Lenguado', unit: 'kg', price: 48, status: 'low', icon: 'flat', color: '#c9b393', photo: 'assets/img/productos/lenguado.jpg', preps: ['Entero', 'Fileteado', 'Para cebiche'] },
+        { name: 'Jurel', unit: 'kg', price: 10, status: 'low', icon: 'fish', color: '#7d97a8', photo: 'assets/img/productos/jurel.jpg', preps: ['Entero', 'Para frito', 'Para sudado'] },
+        { name: 'Filete de salmón', unit: 'kg', price: 65, status: 'ok', icon: 'filet', color: '#ff9b7a', photo: 'assets/img/productos/salmon.jpg', preps: ['En lomo', 'En cubos'] },
+        { name: 'Langostinos grandes', unit: 'kg', price: 45, status: 'ok', icon: 'shrimp', color: '#ff8a65', photo: 'assets/img/productos/langostinos.jpg', preps: ['Con cáscara', 'Pelados'] },
+        { name: 'Choros', unit: 'docena', price: 12, status: 'ok', icon: 'mussel', color: '#2f3b52', photo: 'assets/img/productos/choros.jpg', preps: ['Enteros', 'Limpios'] },
+        { name: 'Pota limpia', unit: 'kg', price: 18, status: 'out', icon: 'squid', color: '#e8c7b5', photo: 'assets/img/productos/pota.jpg', preps: ['En anillos', 'En tiras'] },
+        { name: 'Mix para cebiche', unit: 'kg', price: 28, status: 'ok', icon: 'mix', color: '#ffb199', photo: 'assets/img/productos/mix-cebiche.jpg', preps: ['Listo para preparar'] }
     ],
 
     /* ---------- Guía: qué pescado para cada plato ---------- */
     guide: [
-        { dish: 'Cebiche', tip: 'Carne firme y fresquísima.', fish: 'Corvina, lenguado, bonito' },
-        { dish: 'Sudado', tip: 'Trozos que no se deshagan.', fish: 'Corvina, bonito, jurel' },
-        { dish: 'Frito', tip: 'Entero o en filete, bien seco.', fish: 'Jurel, corvina' },
-        { dish: 'Al horno', tip: 'Grasa natural, queda jugoso.', fish: 'Salmón, bonito' }
+        { dish: 'Cebiche', photo: 'assets/img/platos/cebiche.webp', tip: 'Carne firme y fresquísima.', fish: 'Corvina, lenguado, bonito' },
+        { dish: 'Sudado', photo: 'assets/img/platos/sudado.webp', tip: 'Trozos que no se deshagan.', fish: 'Corvina, bonito, jurel' },
+        { dish: 'Frito', photo: 'assets/img/platos/frito.webp', tip: 'Entero o en filete, bien seco.', fish: 'Jurel, corvina' },
+        { dish: 'Al horno', photo: 'assets/img/platos/horno.webp', tip: 'Grasa natural, queda jugoso.', fish: 'Salmón, bonito' }
     ],
 
     /* ---------- Mensajes de WhatsApp ---------- */

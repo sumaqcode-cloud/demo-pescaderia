@@ -104,6 +104,7 @@ h2 { font-size: clamp(2.2rem, 4.8vw, 3.4rem); color: var(--navy); }
     border: 14px solid #c9a46a; box-shadow: inset 0 0 0 6px #8a6a3d, inset 0 20px 40px rgba(0, 0, 0, .35), 0 30px 60px -20px rgba(0, 0, 0, .6);
 }
 .porthole::after { content: ""; position: absolute; inset: 0; background: linear-gradient(130deg, rgba(255, 255, 255, .22), transparent 40%); }
+.porthole-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .hero-fish { position: absolute; width: 70%; left: 15%; top: 30%; animation: swim 7s ease-in-out infinite; }
 .hero-fish-2 { width: 38%; left: 8%; top: 62%; transform: scaleX(-1); animation: swim2 9s ease-in-out infinite; opacity: .9; }
 @keyframes swim { 0%, 100% { transform: translate(-8%, 0) rotate(-2deg); } 50% { transform: translate(8%, -6%) rotate(2deg); } }
@@ -166,6 +167,8 @@ h2 { font-size: clamp(2.2rem, 4.8vw, 3.4rem); color: var(--navy); }
 .pick-media { position: relative; aspect-ratio: 16 / 10; display: grid; place-items: center; background: linear-gradient(180deg, #dff0f4, #c8e4ec); }
 .pick-media::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 26%; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 20' preserveAspectRatio='none'%3E%3Cpath d='M0 10c10-6 20-6 30 0s20 6 30 0 20-6 30 0 10 6 10 0v10H0z' fill='%23ffffff' fill-opacity='.55'/%3E%3C/svg%3E") bottom / 100% 100% no-repeat; }
 .pick-media .art { width: 78%; position: relative; z-index: 1; }
+.pick-media.has-photo::after { display: none; }
+.pick-media .pick-photo { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; object-fit: cover; }
 .pick-out { position: absolute; z-index: 2; top: 10px; right: 10px; background: var(--coral); color: #fff; font-size: .72rem; font-weight: 700; padding: 3px 10px; border-radius: 999px; }
 .pick-body { padding: 16px; display: flex; flex-direction: column; gap: 12px; flex: 1; }
 .pick-top { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
@@ -259,3 +262,12 @@ h2 { font-size: clamp(2.2rem, 4.8vw, 3.4rem); color: var(--navy); }
     .hero-fish, .hero-fish-2, .bubbles i { animation: none; }
     .js .reveal { opacity: 1; transform: none; transition: none; }
 }
+
+/* Guía con fotos de platos (16/12/2026) */
+.guide-card.has-photo { padding: 0 0 24px; overflow: hidden; }
+.guide-card.has-photo > :not(.guide-photo) { margin-left: 24px; margin-right: 24px; }
+.guide-photo { position: relative; aspect-ratio: 16 / 10; margin-bottom: 30px; }
+.guide-photo img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .5s var(--ease); }
+.guide-card.has-photo:hover .guide-photo img { transform: scale(1.05); }
+.guide-photo .guide-ico { position: absolute; left: 20px; bottom: -26px; margin: 0; background: var(--navy-2); border: 3px solid var(--navy-2); font-size: 1.6rem; width: 52px; height: 52px; box-shadow: 0 6px 16px rgba(0, 0, 0, .3); }
+.guide-card.has-photo:hover .guide-photo .guide-ico { background: #174467; border-color: #174467; }
