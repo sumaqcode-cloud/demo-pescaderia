@@ -14,6 +14,8 @@
     <meta property="og:image:height" content="400">
     <meta name="twitter:card" content="summary_large_image">
     <title>Pescadería El Marino | Pescado fresco del día en Arequipa</title>
+    <link rel="preload" as="image" href="assets/img/portada-mariscos.webp" media="(min-width: 701px)">
+    <link rel="preload" as="image" href="assets/img/portada-mariscos-900.webp" media="(max-width: 700px)">
     <meta name="description" content="Pescado y mariscos frescos que llegan cada madrugada. Mira la pizarra del día, arma tu pedido por kilo y recíbelo en casa en Arequipa.">
     <meta name="theme-color" content="#0c2a43">
     <link rel="icon" type="image/svg+xml" href="assets/logo/favicon.svg">
@@ -43,7 +45,7 @@
             </a>
 
             <nav id="site-nav" class="site-nav" aria-label="Principal">
-                <a href="#inicio">Lo que llegó hoy</a>
+                <a href="#pizarra">Lo que llegó hoy</a>
                 <a href="#pedido">Arma tu pedido</a>
                 <a href="#guia">¿Qué pescado uso?</a>
                 <a href="#puesto">El puesto</a>
@@ -59,26 +61,45 @@
 
     <main id="contenido">
 
-        <!-- HERO: la pizarra del puesto -->
+        <!-- HERO: primero la imagen -->
         <section class="hero" id="inicio">
+            <picture>
+                <source media="(max-width: 700px)" srcset="assets/img/portada-mariscos-900.webp">
+                <img class="hero-bg" src="assets/img/portada-mariscos.webp" alt="Pescados, langostinos, conchas y cangrejos frescos sobre hielo" width="2200" height="1650" fetchpriority="high">
+            </picture>
+            <div class="container hero-inner">
+                <div class="hero-sign">
+                    <p class="sign-top">Mercado San Camilo, puesto 38</p>
+                    <h1>Pescado y mariscos del día, limpios y listos para cocinar</h1>
+                    <p class="hero-lead">Llegan cada madrugada de la costa. Te los cortamos como los vas a preparar.</p>
+                    <div class="hero-actions">
+                        <a href="#pizarra" class="btn btn-boya">Ver lo que llegó hoy</a>
+                        <a href="#pedido" class="btn btn-blanco">Armar mi pedido</a>
+                    </div>
+                    <p class="hero-status"><span class="status" data-open-status></span></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- PIZARRA DEL DÍA -->
+        <section class="section pizarra-sec" id="pizarra">
             <div class="container">
                 <div class="board">
                     <div class="board-main">
                         <p class="board-top">Hoy llegó a las <span data-config="arrivalTime">5:30 a.m.</span><br><span data-today></span></p>
-                        <h1>Pescado fresco del muelle a tu mesa</h1>
+                        <h2 class="board-title">Lo que llegó hoy</h2>
                         <ul class="chalk-list" data-pizarra aria-label="Precios de hoy"></ul>
                         <p class="chalk-foot">Precios por kilo, salvo los choros (por docena). Lo tachado ya se acabó.</p>
                     </div>
                     <div class="board-side">
                         <figure class="board-photo">
-                            <img src="assets/img/hero-pescaderia.jpg" alt="Pescado fresco sobre hielo en el puesto" width="1200" height="1200" fetchpriority="high">
+                            <img src="assets/img/hero-pescaderia.jpg" alt="Pescado fresco sobre hielo en el puesto" width="1200" height="1200" loading="lazy">
                             <figcaption>Te lo limpiamos y cortamos sin costo</figcaption>
                         </figure>
                         <div class="hero-actions">
                             <a href="#pedido" class="btn btn-boya">Armar mi pedido</a>
                             <a href="#" data-wa="general" class="btn btn-chalk">Preguntar por WhatsApp</a>
                         </div>
-                        <p class="board-status"><span class="status" data-open-status></span></p>
                     </div>
                 </div>
             </div>

@@ -20,3 +20,4 @@ Imágenes descargadas de internet para la demo de Pescadería El Marino.
 | `platos/horno.webp` | Pescado al horno · Abhijit Biswas | [Unsplash](https://unsplash.com/photos/6fmwFzYbLqk) | Licencia Unsplash |
 
 Créditos visibles para los visitantes en `creditos.html` (enlace en el pie de página).
+| `portada-mariscos.webp` | Pescados y mariscos sobre hielo (portada) | [Unsplash](https://unsplash.com/photos/tHjXXy1kk_Q) | Licencia Unsplash |

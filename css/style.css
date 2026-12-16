@@ -77,8 +77,23 @@ h3 { font-weight: 700; font-size: 1.2rem; }
 .nav-open .menu-toggle span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
 .nav-overlay { display: none; }
 
-/* ---------- Portada: la pizarra ---------- */
-.hero { padding: 40px 0 70px; }
+/* ---------- Portada: primero la imagen ---------- */
+.hero { position: relative; min-height: calc(100svh - 82px); display: flex; align-items: center; overflow: hidden; background: #dfe9ee; }
+.hero picture, .hero-bg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.hero-bg { object-fit: cover; object-position: 62% 50%; }
+.hero-inner { position: relative; z-index: 1; padding: 50px 0; }
+/* letrero azul del puesto */
+.hero-sign { max-width: 520px; padding: 36px 36px 30px; background: var(--azul); color: #fff; border-radius: 4px; box-shadow: 0 24px 50px -20px rgba(15, 40, 60, .6); }
+.sign-top { font-weight: 600; font-size: .98rem; opacity: .85; }
+.hero-sign h1 { font-weight: 800; font-size: clamp(2.1rem, 3.8vw, 3.2rem); line-height: 1.04; margin: 10px 0 14px; letter-spacing: -.01em; }
+.hero-lead { opacity: .9; margin-bottom: 22px; }
+.hero-sign .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.btn-blanco { background: #fff; color: var(--azul-2); }
+.btn-blanco:hover { background: var(--tiza); }
+.hero-status { margin-top: 18px; font-size: .95rem; }
+
+/* ---------- La pizarra del día ---------- */
+.pizarra-sec { padding: 80px 0 70px; }
 .board { display: grid; grid-template-columns: 1.35fr 1fr; gap: 40px; padding: 46px 48px 40px; color: var(--tiza);
     background: radial-gradient(120% 90% at 30% 20%, var(--pizarra-2) 0%, var(--pizarra) 60%), var(--pizarra);
     border: 16px solid var(--madera); border-radius: 4px;
@@ -87,7 +102,7 @@ h3 { font-weight: 700; font-size: 1.2rem; }
 .board-top { font-family: var(--tizaf); font-size: 1.15rem; color: var(--tiza-2); }
 .board-top [data-today] { display: inline-block; }
 .board-top [data-today]::first-letter { text-transform: uppercase; }
-.board h1 { font-family: var(--tizaf); font-weight: 700; font-size: clamp(2.4rem, 4.8vw, 4.1rem); line-height: 1; margin: 14px 0 26px; max-width: 14ch; }
+.board-title { font-family: var(--tizaf); font-weight: 700; font-size: clamp(2.4rem, 4.6vw, 3.8rem); line-height: 1; margin: 12px 0 24px; color: var(--tiza); }
 .chalk-list { display: grid; gap: 4px; }
 .chalk-list li { display: flex; align-items: baseline; gap: 10px; font-family: var(--tizaf); font-size: 1.35rem; padding: 2px 0; }
 .chalk-name { white-space: nowrap; }
@@ -104,9 +119,8 @@ h3 { font-weight: 700; font-size: 1.2rem; }
 .board-photo { position: relative; transform: rotate(1.5deg); background: #fff; padding: 10px 10px 0; box-shadow: 0 14px 30px rgba(0, 0, 0, .45); }
 .board-photo img { width: 100%; height: auto; aspect-ratio: 5 / 4; object-fit: cover; object-position: 50% 85%; }
 .board-photo figcaption { font-family: var(--tizaf); color: var(--tinta); font-size: 1.15rem; padding: 10px 4px 12px; text-align: center; }
-.hero-actions { display: grid; gap: 10px; }
-.board-status { font-size: .95rem; color: var(--tiza-2); }
-.status { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; color: var(--tiza); }
+.board-side .hero-actions { display: grid; gap: 10px; }
+.status { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; color: #fff; }
 .status::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: #8bd49a; }
 .status.is-closed::before { background: var(--boya); }
 

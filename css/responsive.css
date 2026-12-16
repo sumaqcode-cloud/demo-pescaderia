@@ -25,7 +25,6 @@
 
     .board { grid-template-columns: 1fr; padding: 34px 28px 30px; }
     .board-side { display: grid; grid-template-columns: 1fr 1fr; align-items: start; }
-    .board-status { grid-column: 1 / -1; }
     .pedido-grid { grid-template-columns: 1fr; }
     .cart { position: static; }
     .puesto-inner { grid-template-columns: 1fr; }
@@ -35,12 +34,17 @@
 @media (max-width: 600px) {
     .container { width: min(1180px, 100% - 24px); }
     .section { padding: 70px 0; }
-    .hero { padding: 16px 0 50px; }
+    .hero { min-height: 0; display: block; background: none; }
+    .hero picture, .hero-bg { position: relative; display: block; height: 46svh; min-height: 280px; }
+    .hero-inner { padding: 0 0 20px; margin-top: -60px; }
+    .hero-sign { padding: 26px 20px 22px; }
+    .hero-sign .hero-actions .btn { flex: 1 1 100%; }
+    .pizarra-sec { padding: 40px 0 60px; }
     .brand-text { font-size: 1.25rem; }
     .brand-text small { font-size: .72rem; }
     .board { border-width: 10px; padding: 26px 16px 22px; }
     .board::after { bottom: -10px; height: 6px; }
-    .board h1 { margin: 10px 0 18px; }
+    .board-title { margin: 8px 0 16px; }
     .board-side { grid-template-columns: 1fr; }
     .chalk-list li { flex-wrap: wrap; font-size: 1.15rem; gap: 2px 8px; }
     .chalk-dots { display: none; }
