@@ -115,7 +115,7 @@
                             '<output class="qty-val" data-q="' + step(it) + '">' + fmtQty(step(it), it.unit) + '</output>' +
                             '<button type="button" class="qty-btn" data-d="1" aria-label="Más"' + (out ? ' disabled' : '') + '>+</button>' +
                         '</div>' +
-                        '<button type="button" class="btn btn-navy add"' + (out ? ' disabled' : '') + '>Agregar</button>' +
+                        '<button type="button" class="btn btn-azul add"' + (out ? ' disabled' : '') + '>Agregar</button>' +
                     '</div>' +
                 '</div>' +
             '</article>';
@@ -195,10 +195,9 @@
     /* ---------- Guía ---------- */
     var guide = document.querySelector('[data-guide]');
     if (guide) {
-        var dishIcons = ['🍋', '🍲', '🍳', '🔥'];
         guide.innerHTML = (cfg.guide || []).map(function (g, i) {
             return '<article class="guide-card reveal' + (g.photo ? ' has-photo' : '') + '">' +
-                (g.photo ? '<div class="guide-photo"><img src="' + esc(g.photo) + '" alt="' + esc(g.dish) + '" loading="lazy" width="640" height="420"><span class="guide-ico" aria-hidden="true">' + (dishIcons[i] || '🐟') + '</span></div>' : '<span class="guide-ico" aria-hidden="true">' + (dishIcons[i] || '🐟') + '</span>') +
+                (g.photo ? '<div class="guide-photo"><img src="' + esc(g.photo) + '" alt="' + esc(g.dish) + '" loading="lazy" width="640" height="420"></div>' : '') +
                 '<h3>' + esc(g.dish) + '</h3>' +
                 '<p>' + esc(g.tip) + '</p>' +
                 '<p class="guide-fish"><span>Usa:</span> ' + esc(g.fish) + '</p>' +
